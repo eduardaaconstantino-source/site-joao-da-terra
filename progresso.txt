@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progresso - João da Terra</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+        header, footer { background: #004aad; color: white; text-align: center; padding: 10px; }
+        nav a { color: white; margin: 10px; text-decoration: none; }
+        nav a:hover { text-decoration: underline; }
+        main { padding: 20px; text-align: center; }
+        table { margin: auto; border-collapse: collapse; width: 80%; background: white; }
+        th, td { border: 1px solid #ccc; padding: 10px; text-align: center; }
+        th { background: #004aad; color: white; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meu Progresso</h1>
+        <nav>
+            <a href="index.html">Início</a> |
+            <a href="sobre.html">Sobre</a> |
+            <a href="progresso.html">Progresso</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Acompanhamento das Disciplinas</h2>
+        <table>
+            <tr>
+                <th>Disciplina</th>
+                <th>Status</th>
+                <th>Nota</th>
+            </tr>
+            <tr>
+                <td>Lógica de Programação</td>
+                <td>Concluído</td>
+                <td>9.0</td>
+            </tr>
+            <tr>
+                <td>HTML e CSS</td>
+                <td>Em andamento</td>
+                <td>8.5</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Não iniciado</td>
+                <td>-</td>
+            </tr>
+        </table>
+    </main>
+
+    <footer>
+        © 2025 - CPET | Desenvolvido por Marcos
+    </footer>
+</body>
+</html>

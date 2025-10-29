@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João da Terra - Acompanhamento</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+        header { background: #004aad; color: white; padding: 15px; text-align: center; }
+        nav a { color: white; margin: 10px; text-decoration: none; }
+        nav a:hover { text-decoration: underline; }
+        main { padding: 20px; text-align: center; }
+        footer { background: #004aad; color: white; text-align: center; padding: 10px; position: fixed; bottom: 0; width: 100%; }
+        @media (max-width: 600px) {
+            main { font-size: 16px; }
+            header, footer { font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bem-vindo ao Portal de Estudos - João da Terra</h1>
+        <nav>
+            <a href="index.html">Início</a> |
+            <a href="sobre.html">Sobre</a> |
+            <a href="progresso.html">Progresso</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Olá, João!</h2>
+        <p>Este site foi criado para acompanhar sua evolução no curso do CPET.</p>
+        <p>Use o menu acima para acessar suas informações e progresso.</p>
+    </main>
+
+    <footer>
+        © 2025 - CPET | Desenvolvido por Marcos
+    </footer>
+</body>
+</html>
